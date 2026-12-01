@@ -26,7 +26,7 @@ from upstream release identity are the maintenance problem.
   in [package.json](package.json), `@smartlead/cli`, and the README's upstream
   release links do not identify a fork build or prove it is installed. Source
   synchronization, fork publication, package release, and runtime activation
-  require separate evidence.
+  each need their own evidence.
 
 ## Update
 
@@ -45,8 +45,9 @@ from upstream release identity are the maintenance problem.
    [release.yml](.github/workflows/release.yml) before landing: the former can
    publish npm on `master` pushes, and the latter publishes on version tags.
    Source-upkeep authority does not authorize those release effects. If landing
-   cannot remain within authorized source-only effects, leave the PR blocked
-   with the specific release prerequisite. Do not create release tags or change
+   cannot remain within source-only effects, resolve or avoid the release effect
+   in the PR first, and escalate to Brian only when that is impossible or it would
+   publish to npm or change publishing credentials. Do not create release tags or change
    publishing credentials as an upkeep shortcut.
 4. Advance the accepted baseline in `Background` only when the referenced
    upstream revision has actually been adopted into the maintained default.
