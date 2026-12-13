@@ -32,7 +32,7 @@
   "dependencies": {
     "cli-table3": "^0.6.5",
     "commander": "^12.1.0",
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
