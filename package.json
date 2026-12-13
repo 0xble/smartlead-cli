@@ -37,7 +37,7 @@
   "devDependencies": {
     "@types/node": "^20.14.0",
     "@yao-pkg/pkg": "^6.3.0",
-    "esbuild": "^0.24.0",
+    "esbuild": "^0.28.2",
     "typescript": "^5.5.0"
   },
   "license": "MIT"
